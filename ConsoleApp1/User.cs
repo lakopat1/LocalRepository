@@ -28,5 +28,6 @@ namespace ConsoleApp1
 
         public List<User> Users { get; set; } = new List<User>();
 
+        //revert полная хуйня 
     }
 }
