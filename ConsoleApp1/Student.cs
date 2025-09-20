@@ -29,5 +29,6 @@ namespace ConsoleApp1
         {
             return 0;
         }
+        //изменение 
     }
 }
