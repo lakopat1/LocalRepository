@@ -26,5 +26,7 @@ namespace ConsoleApp1
             return Id;
         }
 
+        public List<User> Users { get; set; } = new List<User>();
+
     }
 }
