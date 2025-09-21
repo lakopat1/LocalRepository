@@ -28,7 +28,9 @@ namespace ConsoleApp1
 
         public List<User> Users { get; set; } = new List<User>();
 
-        //изменение 
+        //dndndsk
+        //dsmfksdmfsd
+        Dictionary<string, string> UserNames { get; }
 
 
 
